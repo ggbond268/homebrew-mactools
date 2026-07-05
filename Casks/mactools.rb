@@ -1,8 +1,8 @@
 cask "mactools" do
-  version "1.0.28"
-  sha256 "affdf8bcc233411f6b8a3e072fe23ea34908804f2e376cbbd366c3e8ff3cdad3"
+  version "1.0.29"
+  sha256 "d620fff933143796eba33d510004cf029ff40b92369a31d562905e62ad1de057"
 
-  url "https://github.com/ggbond268/MacTools/releases/download/v1.0.28/MacTools.dmg"
+  url "https://github.com/ggbond268/MacTools/releases/download/v1.0.29/MacTools.dmg"
   name "MacTools"
   desc "Menu bar toolbox"
   homepage "https://github.com/ggbond268/MacTools"
